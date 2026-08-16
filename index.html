@@ -1,0 +1,447 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陶瓷杯专卖店 | 来自南邦的定制丝网印刷陶瓷马克杯</title>
+<meta name="description" content="陶瓷杯专卖店——丝网印刷标志陶瓷马克杯，在泰国南邦自家工厂手工制作完成。品质卓越，送货到家。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --kiln:#2B2420;
+    --clay:#B5602E;
+    --clay-deep:#8F461C;
+    --cream:#F2E9DD;
+    --celadon:#7C9885;
+    --celadon-deep:#5E7A68;
+    --ash:#8C8074;
+    --ember:#D9A441;
+    --line: rgba(43,36,32,0.14);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--kiln);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--kiln);
+  }
+  .mono{
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    font-size:0.72rem;
+  }
+  a{color:inherit;}
+  .keyword-link{
+    color:var(--clay-deep);
+    text-decoration-thickness:1.5px;
+    text-underline-offset:3px;
+    font-weight:500;
+    transition:color .2s ease;
+  }
+  .keyword-link:hover{color:var(--celadon-deep);}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(242,233,221,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    max-width:1160px; margin:0 auto; padding:16px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .brand{ display:flex; align-items:center; gap:10px; }
+  .brand-mark{ width:30px; height:30px; }
+  .brand-name{ font-family:'Fraunces', serif; font-weight:600; font-size:1.05rem; }
+  nav ul{ list-style:none; display:flex; gap:28px; }
+  nav a{ text-decoration:none; font-size:0.92rem; font-weight:500; color:var(--kiln); opacity:0.75; }
+  nav a:hover{ opacity:1; }
+  .nav-cta{
+    background:var(--clay); color:var(--cream); padding:9px 18px; border-radius:2px;
+    text-decoration:none; font-size:0.85rem; font-weight:500;
+  }
+  @media (max-width:760px){ nav ul{display:none;} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    max-width:1160px; margin:0 auto; padding:70px 28px 60px;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:50px; align-items:center;
+  }
+  .eyebrow{ color:var(--clay-deep); margin-bottom:18px; display:flex; align-items:center; gap:10px;}
+  .eyebrow::before{content:""; width:26px; height:1px; background:var(--clay-deep); display:inline-block;}
+  .hero h1{
+    font-size:clamp(2.3rem, 4.4vw, 3.6rem);
+    line-height:1.05;
+  }
+  .hero h1 em{ font-style:italic; color:var(--clay); }
+  .hero p.lede{
+    margin-top:22px; max-width:46ch; color:#4a423b; font-size:1.05rem;
+  }
+  .hero-cta{ margin-top:32px; display:flex; gap:14px; flex-wrap:wrap; align-items:center;}
+  .btn-primary{
+    background:var(--kiln); color:var(--cream); padding:14px 26px; border-radius:2px;
+    text-decoration:none; font-weight:500; font-size:0.95rem; display:inline-block;
+    transition:background .2s ease;
+  }
+  .btn-primary:hover{ background:var(--clay-deep); }
+  .btn-ghost{
+    text-decoration:underline; text-underline-offset:4px; font-weight:500; font-size:0.95rem;
+  }
+  .hero-art{ position:relative; }
+  .hero-photo{
+    width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:4px;
+    box-shadow:0 24px 50px rgba(43,36,32,0.18);
+  }
+  .hero-art .badge{
+    position:absolute; bottom:-18px; left:-18px; background:var(--kiln); color:var(--cream);
+    padding:14px 18px; border-radius:3px; font-family:'IBM Plex Mono',monospace; font-size:0.72rem;
+    text-transform:uppercase; letter-spacing:0.06em; box-shadow:0 10px 24px rgba(43,36,32,0.25);
+  }
+  @media (max-width:760px){ .hero-art .badge{ left:0; } }
+  .about-photo{
+    width:100%; height:100%; object-fit:cover; border-radius:4px; aspect-ratio:4/3;
+    box-shadow:0 18px 40px rgba(43,36,32,0.14);
+  }
+  .card-photo{
+    width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:2px; margin-bottom:18px;
+  }
+  .mug-tile img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:2px; }
+
+  /* ---------- Signature mug SVG ---------- */
+  .mug-plate{ width:100%; height:auto; display:block; }
+  .throw-line{
+    stroke-dasharray: 4 6;
+    animation: spin 40s linear infinite;
+    transform-origin: 210px 230px;
+  }
+  @keyframes spin{ to{ transform: rotate(360deg);} }
+  @media (prefers-reduced-motion: reduce){ .throw-line{ animation:none; } }
+
+  /* ---------- Marquee strip ---------- */
+  .strip{
+    background:var(--kiln); color:var(--cream);
+    padding:14px 0; overflow:hidden; white-space:nowrap;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .strip-track{ display:inline-flex; gap:48px; animation: marquee 26s linear infinite; }
+  .strip span{ font-family:'IBM Plex Mono', monospace; font-size:0.8rem; letter-spacing:0.08em; text-transform:uppercase; opacity:0.85;}
+  @keyframes marquee{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+
+  /* ---------- Section base ---------- */
+  section{ max-width:1160px; margin:0 auto; padding:90px 28px; }
+  .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:30px; margin-bottom:48px; flex-wrap:wrap;}
+  .section-head h2{ font-size:clamp(1.8rem,3vw,2.5rem); max-width:20ch;}
+  .section-head .num{ color:var(--ash); }
+
+  /* ---------- About / product grid ---------- */
+  .about-grid{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:60px; align-items:center;}
+  .about-grid p{ color:#4a423b; margin-bottom:16px; }
+  .stat-row{ display:flex; gap:40px; margin-top:36px; flex-wrap:wrap;}
+  .stat b{ font-family:'Fraunces',serif; font-size:2rem; display:block; color:var(--clay-deep);}
+  .stat span{ font-size:0.82rem; color:var(--ash);}
+
+  /* ---------- Feature cards ---------- */
+  .cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .card{
+    background:#fff; border:1px solid var(--line); border-radius:3px; padding:32px 26px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover{ transform:translateY(-4px); box-shadow:0 14px 30px rgba(43,36,32,0.08);}
+  .card .icon{ width:44px; height:44px; margin-bottom:20px;}
+  .card h3{ font-size:1.15rem; margin-bottom:10px; font-weight:600;}
+  .card p{ color:#584f47; font-size:0.94rem;}
+  @media (max-width:820px){ .cards{grid-template-columns:1fr;} .about-grid{grid-template-columns:1fr;} .hero{grid-template-columns:1fr;} }
+
+  /* ---------- Gallery ---------- */
+  .gallery{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+  .mug-tile{
+    background:#fff; border:1px solid var(--line); border-radius:3px;
+    padding:22px 14px 16px; text-align:center;
+  }
+  .mug-tile svg{ width:100%; height:auto; }
+  .mug-tile .mono{ margin-top:10px; color:var(--ash); }
+  @media (max-width:820px){ .gallery{grid-template-columns:repeat(2,1fr);} }
+
+  /* ---------- Process ---------- */
+  .process{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--line);}
+  .step{ padding:30px 20px 30px 0; border-right:1px solid var(--line); }
+  .step:last-child{ border-right:none; }
+  .step .mono{ color:var(--clay-deep); margin-bottom:14px; display:block;}
+  .step h3{ font-size:1.05rem; margin-bottom:8px; }
+  .step p{ font-size:0.88rem; color:#584f47; }
+  @media (max-width:820px){ .process{grid-template-columns:1fr;} .step{border-right:none; border-bottom:1px solid var(--line);} }
+
+  /* ---------- Location / contact ---------- */
+  .contact-band{ background:var(--celadon); color:#fff; }
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+  .contact-band h2{ color:#fff; }
+  .contact-band .section-head .num{ color:rgba(255,255,255,0.65); }
+  .info-list{ list-style:none; margin-top:26px; }
+  .info-list li{ padding:14px 0; border-top:1px solid rgba(255,255,255,0.25); display:flex; gap:16px;}
+  .info-list li:last-child{ border-bottom:1px solid rgba(255,255,255,0.25); }
+  .info-list .label{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.75; width:120px; flex-shrink:0;}
+  .info-list a{ text-decoration:underline; text-underline-offset:3px; }
+  .map-note{ background:rgba(255,255,255,0.12); border:1px dashed rgba(255,255,255,0.4); border-radius:3px; padding:26px; font-size:0.92rem;}
+  @media (max-width:820px){ .contact-grid{grid-template-columns:1fr;} }
+
+  /* ---------- Footer ---------- */
+  footer{ background:var(--kiln); color:var(--cream); }
+  .footer-wrap{ max-width:1160px; margin:0 auto; padding:60px 28px 34px; }
+  .footer-top{ display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; padding-bottom:40px; border-bottom:1px solid rgba(242,233,221,0.15);}
+  .footer-top p{ color:rgba(242,233,221,0.7); font-size:0.92rem; margin-top:14px; max-width:34ch;}
+  .footer-top h4{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--ember); margin-bottom:16px;}
+  .footer-top ul{ list-style:none; }
+  .footer-top li{ margin-bottom:10px; }
+  .footer-top a{ text-decoration:none; color:rgba(242,233,221,0.85); font-size:0.92rem; }
+  .footer-top a:hover{ color:var(--ember); }
+  .footer-bottom{ display:flex; justify-content:space-between; align-items:center; padding-top:24px; flex-wrap:wrap; gap:12px;}
+  .footer-bottom span{ font-size:0.78rem; color:rgba(242,233,221,0.55);}
+  @media (max-width:820px){ .footer-top{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <path d="M9 12h16v14a8 8 0 0 1-8 8 8 8 0 0 1-8-8V12z" fill="#B5602E"/>
+        <path d="M25 15h4a4 4 0 0 1 0 8h-4" stroke="#2B2420" stroke-width="2" fill="none"/>
+        <path d="M9 16h16" stroke="#F2E9DD" stroke-width="1.5"/>
+      </svg>
+      <span class="brand-name">陶瓷杯专卖店</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#product">产品</a></li>
+        <li><a href="#gallery">图库</a></li>
+        <li><a href="#visit">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">立即选购</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top" style="padding-top:60px;">
+    <div>
+      <p class="eyebrow mono">泰国南邦 · 自创立之初，手工烧制</p>
+      <h1>定制<em>陶瓷马克杯</em>，<br>为您的标志丝网印刷。</h1>
+      <p class="lede">我们在南邦自家工厂制作<a class="keyword-link" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">丝网印刷标志陶瓷马克杯</a>——优质陶土、精心上釉，印花经得起洗碗机的考验。每份订单都直接送货到家。</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">订购您的马克杯</a>
+        <a class="btn-ghost" href="#product">了解制作过程 ↓</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="hero-photo" src="https://cn.lnwfile.com/_/cn/_raw/qi/60/ne.jpg" alt="Ceramic mug with a screen-printed logo design, held up close">
+      <span class="badge">丝网印刷 · 窑烧制作</span>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="strip-track">
+      <span>★ 丝网印刷标志陶瓷马克杯</span>
+      <span>★ 南邦制造</span>
+      <span>★ 批发与零售订单</span>
+      <span>★ 全国配送</span>
+      <span>★ 丝网印刷标志陶瓷马克杯</span>
+      <span>★ 南邦制造</span>
+      <span>★ 批发与零售订单</span>
+      <span>★ 全国配送</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow mono">工作坊</p>
+        <h2>由陶艺师经营，<br>而非印刷店。</h2>
+        <img class="about-photo" style="margin-top:28px;" src="https://cn.lnwfile.com/_/cn/_raw/ls/pn/un.jpg" alt="Ceramic mugs arranged on a wooden tray">
+      </div>
+      <div>
+        <p>陶瓷杯专卖店由 Chompunuch Tachanatta 在南邦创立并经营——这座城市以世代相传的陶瓷工艺闻名。我们寄出的每一件<a class="keyword-link" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">丝网印刷标志陶瓷马克杯</a>，都从原始陶土开始，经过塑形、烧制、上釉，最后在厂内完成印刷，质量把控从不离开我们的工厂。</p>
+        <p>无论您需要一个礼品杯，还是数百个用于公司发布会，我们都会精心包装并全国发货。</p>
+        <div class="stat-row">
+          <div class="stat"><b>1016</b><span>南邦 Uparat 路</span></div>
+          <div class="stat"><b>8–5</b><span>每日营业，上午8点至下午5点</span></div>
+          <div class="stat"><b>100%</b><span>厂内烧制与印刷</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT / FEATURES -->
+  <section id="product">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow mono">为何在此订购</p>
+        <h2>为经久耐用的标志而生。</h2>
+      </div>
+      <p class="num mono">01 / 03</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <img class="card-photo" src="https://cn.lnwfile.com/_/cn/_raw/yj/qu/je.jpg" alt="Brown and white ceramic mugs">
+        <h3>南邦本地陶土</h3>
+        <p>本地采购与烧制，让每个杯子的杯壁厚实均匀，保温性好且不易磕损。</p>
+      </div>
+      <div class="card">
+        <img class="card-photo" src="https://cn.lnwfile.com/_/cn/_raw/p5/so/gt.jpg" alt="White ceramic mug with a printed logo and a spoon">
+        <h3>丝网印刷，非贴纸</h3>
+        <p>您的标志被丝网印刷进釉层，日常使用中不会脱落、褪色或刮花。</p>
+      </div>
+      <div class="card">
+        <img class="card-photo" src="https://cn.lnwfile.com/_/cn/_raw/mj/ba/iv.jpg" alt="Mugs and packaging ready on a kitchen counter">
+        <h3>送货到家</h3>
+        <p>包装牢固，全国配送，无论是单件礼品还是企业批量订单皆可。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow mono">窑中臻品一览</p>
+        <h2>多种造型与釉色可选。</h2>
+      </div>
+      <p class="num mono">02 / 03</p>
+    </div>
+    <div class="gallery">
+      <div class="mug-tile">
+        <img src="https://images.pexels.com/photos/6312178/pexels-photo-6312178.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Plain white ceramic mugs">
+        <p class="mono">釉白色</p>
+      </div>
+      <div class="mug-tile">
+        <img src="https://images.pexels.com/photos/4061532/pexels-photo-4061532.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Orange ceramic mug with a printed logo">
+        <p class="mono">炽焰橙</p>
+      </div>
+      <div class="mug-tile">
+        <img src="https://images.pexels.com/photos/11390372/pexels-photo-11390372.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Vintage-style ceramic mug with a printed logo">
+        <p class="mono">复古印花</p>
+      </div>
+      <div class="mug-tile">
+        <img src="https://images.pexels.com/photos/16069418/pexels-photo-16069418.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Black ceramic mug with printed text">
+        <p class="mono">窑炭黑</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow mono">订单流程</p>
+        <h2>从陶土到您的书桌。</h2>
+      </div>
+      <p class="num mono">03 / 03</p>
+    </div>
+    <div class="process">
+      <div class="step">
+        <span class="mono">第一步</span>
+        <h3>发送您的标志</h3>
+        <p>邮件发送您的设计和数量——我们当天回复报价。</p>
+      </div>
+      <div class="step">
+        <span class="mono">第二步</span>
+        <h3>拉坯与烧制</h3>
+        <p>马克杯在我们南邦的工作坊内塑形并窑烧。</p>
+      </div>
+      <div class="step">
+        <span class="mono">第三步</span>
+        <h3>丝网印刷</h3>
+        <p>您的标志被印刷并固定在釉层中，形成永久性效果。</p>
+      </div>
+      <div class="step">
+        <span class="mono">第四步</span>
+        <h3>包装与发货</h3>
+        <p>精心装箱，全国配送，直达您家门口。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / VISIT -->
+  <section class="contact-band" id="visit">
+    <div style="max-width:1160px;margin:0 auto;padding:90px 28px;">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow mono" style="color:#fff;">参观或订购</p>
+          <h2>欢迎参观窑厂，<br>或随时在线订购。</h2>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <ul class="info-list">
+          <li><span class="label">地址</span><span>泰国南邦府（Lampang）孟县（Mueang District）素东分区（Suan Dok），乌帕拉路（Uparat Road）1016号，邮编 52100</span></li>
+          <li><span class="label">电话</span><a href="tel:+66819799874">+66 81 979 9874</a></li>
+          <li><span class="label">邮箱</span><a href="mailto:ceramicmugshop@gmail.com">ceramicmugshop@gmail.com</a></li>
+          <li><span class="label">营业时间</span><span>每日营业，上午8:00 – 下午5:00</span></li>
+          <li><span class="label">店主</span><span>春帕努·塔查纳塔（Chompunuch Tachanatta）</span></li>
+          <li><span class="label">脸书</span><a href="https://www.facebook.com/ceramicloverlampang" target="_blank" rel="noopener">ceramicloverlampang</a></li>
+          <li><span class="label">视频</span><a href="https://www.youtube.com/watch?v=OQl1te9UilQ" target="_blank" rel="noopener">在YouTube观看</a></li>
+        </ul>
+        <div class="map-note">
+          <p class="mono" style="color:#fff; margin-bottom:12px;">准备好订购了吗？</p>
+          <p style="margin-bottom:20px;">浏览我们全系列的<a class="keyword-link" style="color:#fff; text-decoration-color:#fff;" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">丝网印刷标志陶瓷马克杯</a>款式，直接在我们的网站上下单。</p>
+          <a class="btn-primary" style="background:#2B2420;" href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">访问商店 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-wrap">
+    <div class="footer-top">
+      <div>
+        <span class="brand-name" style="font-size:1.2rem;">陶瓷杯专卖店</span>
+        <p>丝网印刷标志陶瓷马克杯，在泰国南邦制作与烧制。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#product">为何在此订购</a></li>
+          <li><a href="#gallery">图库</a></li>
+          <li><a href="#visit">参观与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>订购</h4>
+        <ul>
+          <li><a href="http://www.xn--12cgu2gjw3fra7hh3g.net/" target="_blank" rel="noopener">选购丝网印刷标志陶瓷马克杯</a></li>
+          <li><a href="https://www.facebook.com/ceramicloverlampang" target="_blank" rel="noopener">Facebook 主页</a></li>
+          <li><a href="https://www.youtube.com/watch?v=OQl1te9UilQ" target="_blank" rel="noopener">工厂视频</a></li>
+          <li><a href="mailto:ceramicmugshop@gmail.com">发邮件给我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 陶瓷杯专卖店，泰国南邦</span>
+      <span>店主：春帕努·塔查纳塔（Chompunuch Tachanatta）</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+>
